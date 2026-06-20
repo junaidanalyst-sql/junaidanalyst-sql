@@ -59,7 +59,11 @@ Analyzing operational efficiency and business performance through KPI driven ins
 
 ---
 
+
 ## Connect With Me
 
-LinkedIn:
-www.linkedin.com/in/junaidchoudharybpit
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junaidchoudharybpit)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junaid.choudhary.analytics@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-junaidanalyst--sql-181717?style=for-the-badge&logo=github)](https://github.com/junaidanalyst-sql)
