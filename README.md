@@ -4,7 +4,7 @@
 
 Aspiring Healthcare, Business, and Marketing Analytics Professional with a background in Electronics and Communication Engineering.
 
-Currently building analytics projects focused on healthcare outcomes, business performance, customer behavior, and data-driven decision making.
+Currently building analytics projects focused on healthcare outcomes, business performance, customer behavior, and data driven decision making.
 
 ---
 
@@ -22,16 +22,16 @@ Currently building analytics projects focused on healthcare outcomes, business p
 ## Featured Projects
 
 ### Healthcare Readmission Risk Analytics
-Identifying high-risk patients and designing intervention strategies to reduce avoidable hospital readmissions.
+Identifying high risk patients and designing intervention strategies to reduce avoidable hospital readmissions.
 
 ### Healthcare Claims Cost Analytics
 Analyzing healthcare claims data to identify cost drivers and utilization patterns.
 
 ### Customer Lifetime Value & Churn Analytics
-Evaluating customer retention risk and long-term customer value.
+Evaluating customer retention risk and long term customer value.
 
 ### Revenue & Operations Performance Analytics
-Analyzing operational efficiency and business performance through KPI-driven insights.
+Analyzing operational efficiency and business performance through KPI driven insights.
 
 ---
 
